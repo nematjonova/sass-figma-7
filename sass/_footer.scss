@@ -1,0 +1,47 @@
+footer{
+    padding: 57px 147px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    .foottext{
+        display: flex;
+        align-items:start;
+        gap: 133px;
+        .f1{
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+    }
+    .mins{
+        display: flex;
+        gap: 94px;
+        .f2{
+            display: flex;
+            flex-direction: column;
+            gap: 26px;
+        }
+    }
+    h3{
+        font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+    }
+    p{
+        font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #C4C4C4;
+    }
+    .ends{
+        display: flex;
+        justify-content: center;
+    }
+}

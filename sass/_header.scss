@@ -1,0 +1,27 @@
+header{
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+    padding: 78px 141px;
+    .headtext{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+    h1{
+font-weight: 700;
+font-style: Bold;
+font-size: 56px;
+line-height: 74.4px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #C4C4C4;
+    }
+    p{
+font-weight: 400;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0px;
+color: #646464;
+    }
+}

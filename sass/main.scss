@@ -1,0 +1,95 @@
+@import 'nav';
+@import 'header';
+@import 'section';
+@import 'footer';
+@import 'button';
+body{
+    width: 100%;
+    font-family: Ubuntu;
+    background-color: #040F28;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #C4C4C4;
+
+}
+a:hover{ 
+color: #646464;
+}
+main{
+    display: flex;
+    gap: 96px;
+    padding: 90px 269px;
+    justify-content: center;
+    background-color: white;
+    .number{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+    h1{
+font-weight: 700;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: -0.5%;
+text-align: center;
+color: #070707;
+    }
+    p{
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: -0.5%;
+color: #070707;
+    }
+    span{
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: -0.5%;
+color: #C4C4C4;
+    }
+    hr{
+        color: #D8D8D8;
+    }
+}
+.texts{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 29px;
+    justify-content: center;
+    padding: 110px 100px;
+    h1{
+color: white;
+font-family: Ubuntu;
+font-weight: 500;
+font-size: 40px;
+line-height: 50px;
+letter-spacing: 0%;
+text-align: center;
+
+    }
+    p{
+color: #999999;
+font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+
+
+    }
+}
